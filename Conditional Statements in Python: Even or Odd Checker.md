@@ -25,3 +25,4 @@ else:
 <img width="582" height="205" alt="image" src="https://github.com/user-attachments/assets/c00dbdd7-fd66-4984-aa98-d7283c822d7d" />
 
 ## Result
+Thus,a Python program to check whether the given number is **even** or **odd** using `if...else` statements is successfull.
