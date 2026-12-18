@@ -19,3 +19,5 @@ print('a')
 
 
 ## Result
+Thus, the Python program to print characters using character literals was executed successfully.
+
