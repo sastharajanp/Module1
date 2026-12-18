@@ -26,3 +26,4 @@ print("Imaginary part is:", x.imag)
 <img width="516" height="283" alt="image" src="https://github.com/user-attachments/assets/0efac7eb-1096-4bce-80e7-5616d1a5b627" />
 
 ## Result
+The program successfully creates a complex number using user inputs and displays its real and imaginary parts using .real and .imag attributes.
